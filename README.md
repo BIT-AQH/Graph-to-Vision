@@ -257,20 +257,18 @@ Development commands are documented in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Citation
 
-If you use this benchmark or code, please cite the associated
-[Graph-to-Vision preprint](https://arxiv.org/abs/2503.21435). This code follows the revised
-TMM manuscript; the citation below uses its updated title and the original arXiv identifier.
-The online preprint may retain the earlier title until the replacement is announced.
+If you use this benchmark or code, please cite our
+[Graph-to-Vision paper](https://arxiv.org/abs/2503.21435):
 
 ```bibtex
-@misc{ai2025graphtovision,
-  title = {Graph-to-Vision: Benchmarking Multi-Graph Visual Reasoning with Vision-Language Models},
-  author = {Ai, Qihang and Li, Ruizhou and Wang, Menghui and Jiang, Haiyun},
-  year = {2025},
-  eprint = {2503.21435},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.AI},
-  url = {https://arxiv.org/abs/2503.21435}
+@misc{ai2026graphtovisionbenchmarkingmultigraphvisual,
+      title={Graph-to-Vision: Benchmarking Multi-Graph Visual Reasoning with Vision-Language Models}, 
+      author={Qihang Ai and Ruizhou Li and Menghui Wang and Haiyun Jiang},
+      year={2026},
+      eprint={2503.21435},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2503.21435}, 
 }
 ```
 

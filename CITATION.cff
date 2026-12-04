@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this benchmark or code, please cite the Graph-to-Vision paper. The title follows the revised TMM manuscript."
+message: "If you use this benchmark or code, please cite the Graph-to-Vision paper."
 title: "Graph-to-Vision: Benchmarking Multi-Graph Visual Reasoning with Vision-Language Models"
 type: software
 authors:
@@ -25,7 +25,7 @@ preferred-citation:
       given-names: Menghui
     - family-names: Jiang
       given-names: Haiyun
-  year: 2025
+  year: 2026
   journal: arXiv
   url: "https://arxiv.org/abs/2503.21435"
   identifiers:
