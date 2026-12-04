@@ -3,7 +3,7 @@
 # Graph-to-Vision
 ### Benchmarking Multi-Graph Visual Reasoning with Vision-Language Models
 
-[Paper](https://arxiv.org/abs/2503.21435) · [Dataset Statistics](#dataset-statistics) · [MIT License](LICENSE)
+[Paper](https://arxiv.org/abs/2503.21435) · [Dataset (Hugging Face)](https://huggingface.co/datasets/PG23/Graph-to-Vision) · [Dataset Statistics](#dataset-statistics) · [MIT License](LICENSE)
 
 [Overview](#overview) · [Dataset](#dataset) · [Evaluation](#evaluation) · [Ablations](#ablation-studies) · [Fine-tuning](#fine-tuning) · [Citation](#citation)
 
@@ -110,7 +110,23 @@ To compute statistics from your own manifests, see [Dataset Statistics](docs/dat
 
 ### Data Preparation
 
-Arrange your benchmark files as follows:
+Download the official benchmark dataset from
+**[PG23/Graph-to-Vision](https://huggingface.co/datasets/PG23/Graph-to-Vision)** on Hugging Face:
+
+```bash
+pip install -U huggingface_hub
+python scripts/download_data.py --output-dir data
+```
+
+Or load the Parquet splits directly with 🤗 `datasets`:
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("PG23/Graph-to-Vision")
+```
+
+After downloading via `scripts/download_data.py`, your directory is arranged as follows:
 
 ```text
 data/

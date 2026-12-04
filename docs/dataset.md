@@ -1,5 +1,18 @@
 # Dataset Preparation
 
+## Download from Hugging Face
+
+The released benchmark manifests and reorganized images are hosted at
+**[PG23/Graph-to-Vision](https://huggingface.co/datasets/PG23/Graph-to-Vision)**:
+
+```bash
+pip install -U huggingface_hub
+python scripts/download_data.py --output-dir data
+```
+
+For direct exploration or data-loader integration, you can also load the embedded Parquet splits via
+`datasets.load_dataset("PG23/Graph-to-Vision")`.
+
 ## Dataset Statistics
 
 The README figure is generated from `assets/dataset_statistics.json`, a counts-only
