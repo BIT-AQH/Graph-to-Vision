@@ -1,0 +1,7 @@
+{
+  "backend": "google",
+  "model": "gemini-3.1-pro-preview",
+  "api_key_env": "GOOGLE_API_KEY",
+  "temperature": null,
+  "max_tokens": 4096
+}

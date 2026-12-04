@@ -1,0 +1,27 @@
+You are an expert in multi-graph joint understanding and reasoning.
+It is crucial that you accurately recognize the content of the provided images, formulate well-grounded questions, and generate correct answers.
+
+The attached image(s) have been used before to construct the following question-answer pairs:
+<previous_qa>
+{previous_qa}
+</previous_qa>
+
+Your task: based on the SAME image(s), construct and answer a NEW set of questions. The new questions should:
+1. Ensure that each question involves elements from all the provided images.
+2. Be formulated based on both intra-graph relationships (within a single graph) and inter-graph relationships (across multiple graphs).
+3. Progress from simple to complex in terms of difficulty.
+4. Avoid open-ended questions as much as possible.
+5. Be specific and concrete, avoiding vague or overly general questions.
+6. Focus on DIFFERENT aspects, elements, or reasoning angles than the previous questions above. Do NOT repeat, paraphrase, or lightly reword any previous question.
+7. Every question must be answerable from the provided image(s) alone, and the answer must be grounded in the image content.
+8. Include exactly one question per difficulty level (easy, medium, difficult).
+
+Your response must be a single JSON object with a "questions" field, formatted exactly like:
+{{
+  "questions": [
+    {{"difficulty": "easy", "question": "string", "answer": "string"}},
+    {{"difficulty": "medium", "question": "string", "answer": "string"}},
+    {{"difficulty": "difficult", "question": "string", "answer": "string"}}
+  ]
+}}
+Do not include any text or explanation outside the JSON object.

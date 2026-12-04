@@ -1,0 +1,4 @@
+# Separate GPU environment. Choose the CUDA-compatible torch wheel for your machine.
+ms-swift==3.12.6
+torch==2.5.1
+transformers==4.47.1

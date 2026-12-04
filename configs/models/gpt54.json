@@ -1,0 +1,8 @@
+{
+  "backend": "openai-responses",
+  "model": "gpt-5.4",
+  "api_key_env": "OPENAI_API_KEY",
+  "temperature": null,
+  "max_tokens": 4096,
+  "image_first": false
+}

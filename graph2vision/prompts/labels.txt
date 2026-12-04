@@ -1,0 +1,3 @@
+Inspect the attached graph image. Extract the text labels of its nodes and edges,
+preserving direction labels and relationship names. Do not infer invisible text.
+Return one JSON object with a nonempty "labels" array of strings. Include no other text.

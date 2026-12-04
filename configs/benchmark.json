@@ -1,0 +1,22 @@
+{
+  "dataset": {
+    "items": {"train": 3361, "valid": 360, "test": 300},
+    "clusters": {"train": 1121, "valid": 120, "test": 277},
+    "images": {"train": 2748, "valid": 294, "test": 685},
+    "test_difficulty": {"easy": 100, "medium": 100, "difficult": 100},
+    "test_types": {"knowledge_graph": 50, "flowchart": 50, "mindmap": 49, "routemap": 50, "heterogeneous": 101}
+  },
+  "judge": "Qwen3.8-27B",
+  "dimensions": ["gpa", "ira", "rcc"],
+  "score_range": [1, 5],
+  "ablation_subject": "Qwen3.5-27B",
+  "ablation_decoding": "greedy",
+  "ablation_correction": "Holm within dimension",
+  "fine_tuning": {
+    "ms_swift": "3.12.6", "torch": "2.5.1", "seeds": [42, 43, 44],
+    "rank": 8, "alpha": 32, "target_modules": "all-linear", "learning_rate": 0.0002,
+    "warmup_ratio": 0.05, "dtype": "bfloat16", "batch_size": 1,
+    "gradient_accumulation_steps": 16, "max_length": 16384, "epochs": 1,
+    "extra_mplug_epochs": 3, "correction": "none"
+  }
+}

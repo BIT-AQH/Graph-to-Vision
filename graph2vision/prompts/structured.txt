@@ -1,0 +1,11 @@
+Extract the graph structure of this diagram as text.
+Output exactly three sections, in this order, and nothing else:
+
+NODES:
+<one node label per line, using the exact wording from the figure>
+
+EDGES:
+<one edge per line, written "source -> target" for a directed edge or "source -- target" for an undirected one; reuse the exact labels from NODES>
+
+STRUCTURE:
+<at most 3 short lines: the root or central node, the hierarchy levels, and any clusters or branches>

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source": "Frozen benchmark manifests accompanying the TMM revision of 2026-09-17; split and graph-type totals match manuscript Table I and supplementary Appendix C.",
+  "splits": {
+    "train": {
+      "qa_pairs": 3361,
+      "graph_groups": 1121,
+      "referenced_images": 2748,
+      "graph_type": {
+        "knowledge_graph": 555,
+        "flowchart": 555,
+        "routemap": 552,
+        "mindmap": 565,
+        "heterogeneous": 1134
+      },
+      "difficulty": {
+        "easy": 1112,
+        "medium": 1137,
+        "difficult": 1112
+      },
+      "image_count": {
+        "2": 1912,
+        "3": 1392,
+        "4": 45,
+        "5": 12
+      }
+    },
+    "valid": {
+      "qa_pairs": 360,
+      "graph_groups": 120,
+      "referenced_images": 294,
+      "graph_type": {
+        "knowledge_graph": 60,
+        "flowchart": 60,
+        "routemap": 60,
+        "mindmap": 60,
+        "heterogeneous": 120
+      },
+      "difficulty": {
+        "easy": 120,
+        "medium": 120,
+        "difficult": 120
+      },
+      "image_count": {
+        "2": 219,
+        "3": 123,
+        "4": 15,
+        "5": 3
+      }
+    },
+    "test": {
+      "qa_pairs": 300,
+      "graph_groups": 277,
+      "referenced_images": 685,
+      "graph_type": {
+        "knowledge_graph": 50,
+        "flowchart": 50,
+        "routemap": 50,
+        "mindmap": 49,
+        "heterogeneous": 101
+      },
+      "difficulty": {
+        "easy": 100,
+        "medium": 100,
+        "difficult": 100
+      },
+      "image_count": {
+        "2": 173,
+        "3": 118,
+        "4": 5,
+        "5": 1,
+        "6": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+
+        # You are an expert evaluator assessing the performance of a multimodal AI model on a multi-graph reasoning benchmark.
+        The original image(s) that the question refers to are ATTACHED to this message. You can and should inspect them directly.
+        Given the attached image(s), the following question, the model's answer, and the human-written reference answer, please rate the model's response along the following three evaluation dimensions. Each score must be an integer from 1 to 5, where 1 indicates very poor performance and 5 indicates excellent performance.
+        -----------------------
+        Question: @@QUESTION@@
+        Model's answer: @@MODEL_ANS@@
+        Reference answer: @@STANDARD_ANS@@
+        # Evaluation Criteria:
+        1. Graph Parsing Accuracy (GPA)
+        Evaluate whether the model accurately identifies and interprets key structural features of the
+        involved graphs (such as node relationships, edge directions, clusters, paths, etc.) and appropriately
+        integrates this structural information into its answer. Verify the model's structural claims against the attached image(s): score higher if the model demonstrates awareness of graph-specific elements that match the actual image content; score lower if it ignores, misreads, or misrepresents structural relationships visible in the image(s).
+        2. Instructional Reasoning Accuracy (IRA)
+        Evaluate whether the model correctly follows the instruction or task implied in the question. - Score higher if the model precisely follows the instruction and directly addresses the task. - Score lower if the model responds vaguely, omits critical instruction elements, or answers a
+        different question.
+        3. Reasoning Consistency and Completeness (RCC)
+        Assess the quality of the model’s reasoning process. - Score higher if the explanation is coherent, logically ordered, and supports the final answer. - Score lower if the reasoning is fragmented, contains contradictions, or lacks key inference steps.
+        # Output format:
+        Return exactly one JSON object with keys `gpa`, `ira`, and `rcc`. Each value must be an integer from 1 to 5. Do not include any explanation or commentary outside the JSON object.
+        Example:
+        ```json
+        {"gpa": 3, "ira": 2, "rcc": 4}
+        ```
+        

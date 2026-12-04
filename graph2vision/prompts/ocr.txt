@@ -1,0 +1,6 @@
+Transcribe every piece of text that is written in this image.
+Rules:
+- Output ONLY the text strings you can read, one per line.
+- Do NOT describe the layout, the shapes, the colours, the arrows, or any relationship between items.
+- Do NOT add commentary, headings, numbering, or explanation.
+- Preserve the original wording and spelling exactly.

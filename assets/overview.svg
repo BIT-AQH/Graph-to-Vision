@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="310" viewBox="0 0 1280 310" role="img" aria-labelledby="title desc">
+  <title id="title">Graph-to-Vision evaluation protocol</title>
+  <desc id="desc">The VLM under evaluation reasons over multiple graph images. A separate VLM-as-a-Judge scores the model answer against the complete original graph set, question and reference answer on GPA, IRA and RCC.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#52657b"/></marker>
+  </defs>
+  <rect width="1280" height="310" rx="16" fill="#f8fafc"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#192d45">
+    <text x="30" y="37" font-size="14" letter-spacing="1.5" font-weight="700">MULTI-GRAPH VISUAL REASONING · EVALUATION PROTOCOL</text>
+    <g fill="none" stroke="#90a2b5" stroke-width="2">
+      <path d="M245 108 V65 H884 V111" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+    </g>
+    <rect x="442" y="51" width="372" height="28" rx="8" fill="#f8fafc"/>
+    <text x="628" y="70" text-anchor="middle" font-size="14" fill="#52657b">Original graphs + question + reference answer</text>
+    <rect x="28" y="107" width="324" height="145" rx="12" fill="#eef4fc" stroke="#c0d2e8"/>
+    <text x="48" y="135" font-size="17" font-weight="700">Graph group + question</text>
+    <g stroke="#577da6" stroke-width="2" fill="white">
+      <rect x="50" y="150" width="128" height="65" rx="7"/>
+      <rect x="198" y="150" width="128" height="65" rx="7"/>
+      <circle cx="78" cy="182" r="13"/><circle cx="148" cy="182" r="13"/>
+      <circle cx="226" cy="182" r="13"/><circle cx="296" cy="182" r="13"/>
+      <path d="M93 182 H131" marker-end="url(#arrow)"/>
+      <path d="M241 182 H279" marker-end="url(#arrow)"/>
+    </g>
+    <g text-anchor="middle" font-size="13">
+      <text x="78" y="187">A</text><text x="148" y="187">B</text>
+      <text x="226" y="187">B</text><text x="296" y="187">C</text>
+    </g>
+    <text x="49" y="237" font-size="13" fill="#52657b">How are A and C connected?</text>
+    <path d="M353 178 H408" stroke="#52657b" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="421" y="126" width="184" height="108" rx="12" fill="#eef6f1" stroke="#adcbbc"/>
+    <text x="513" y="159" text-anchor="middle" font-size="19" font-weight="700">VLM under</text>
+    <text x="513" y="183" text-anchor="middle" font-size="19" font-weight="700">evaluation</text>
+    <text x="513" y="211" text-anchor="middle" font-size="13" fill="#52657b">Joint reasoning across graphs</text>
+    <path d="M606 178 H732" stroke="#52657b" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="670" y="163" text-anchor="middle" font-size="13" fill="#52657b">Model answer</text>
+    <rect x="748" y="126" width="252" height="108" rx="12" fill="#f3eff9" stroke="#c8b8df"/>
+    <text x="874" y="164" text-anchor="middle" font-size="19" font-weight="700">VLM-as-a-Judge</text>
+    <text x="874" y="191" text-anchor="middle" font-size="14" fill="#52657b">Qwen3.8-27B</text>
+    <text x="874" y="213" text-anchor="middle" font-size="13" fill="#52657b">Complete original graph context</text>
+    <path d="M1001 178 H1054" stroke="#52657b" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="1068" y="109" width="184" height="143" rx="12" fill="white" stroke="#cbd5e1"/>
+    <text x="1090" y="139" font-size="17" font-weight="700">Evaluation</text>
+    <text x="1090" y="168" font-size="15">GPA</text><text x="1229" y="168" text-anchor="end" font-size="14" fill="#52657b">1–5</text>
+    <text x="1090" y="196" font-size="15">IRA</text><text x="1229" y="196" text-anchor="end" font-size="14" fill="#52657b">1–5</text>
+    <text x="1090" y="224" font-size="15">RCC</text><text x="1229" y="224" text-anchor="end" font-size="14" fill="#52657b">1–5</text>
+    <text x="640" y="285" text-anchor="middle" font-size="13" fill="#52657b">Knowledge graphs · Flowcharts · Mind maps · Route maps  |  Homogeneous and heterogeneous groups</text>
+  </g>
+</svg>

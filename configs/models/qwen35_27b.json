@@ -1,0 +1,11 @@
+{
+  "backend": "openai-chat",
+  "model": "Qwen3.5-27B",
+  "base_url_env": "G2V_BASE_URL",
+  "api_key_env": "G2V_API_KEY",
+  "temperature": 0,
+  "max_tokens": 1024,
+  "timeout": 600,
+  "extra_body": {"chat_template_kwargs": {"enable_thinking": false}},
+  "image_first": true
+}
