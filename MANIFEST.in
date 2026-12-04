@@ -1,4 +1,4 @@
-include README.md LICENSE CITATION.cff THIRD_PARTY_NOTICES.md CONTRIBUTING.md
+include README.md LICENSE CITATION.cff
 include .env.example
 include generate_answers.py generate_judgments.py show_results.py
 recursive-include configs *.json

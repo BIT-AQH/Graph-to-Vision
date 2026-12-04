@@ -269,7 +269,6 @@ tests/                 # Protocol and execution tests
 ```
 
 To add a model backend, see [Adding a Model](docs/adding_models.md).
-Development commands are documented in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Citation
 
@@ -291,4 +290,4 @@ If you use this benchmark or code, please cite our
 ## License
 
 Project code is released under the [MIT License](LICENSE). Datasets, third-party models,
-and external assets retain their respective terms; see [Third-party Notices](THIRD_PARTY_NOTICES.md).
+and external assets retain their respective terms.
