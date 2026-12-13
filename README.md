@@ -3,9 +3,12 @@
 # Graph-to-Vision
 ### Benchmarking Multi-Graph Visual Reasoning with Vision-Language Models
 
-[Paper](https://arxiv.org/abs/2503.21435) · [Dataset (Hugging Face)](https://huggingface.co/datasets/PG23/Graph-to-Vision) · [Dataset Statistics](#dataset-statistics) · [MIT License](LICENSE)
+[![arXiv](https://img.shields.io/badge/arXiv-2503.21435-b31b1b.svg)](https://arxiv.org/abs/2503.21435)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Hugging%20Face-yellow.svg)](https://huggingface.co/datasets/PG23/Graph-to-Vision)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Citation](https://img.shields.io/badge/%F0%9F%93%9A%20Citation-BibTeX-6f42c1.svg)](#citation)
 
-[Overview](#overview) · [Dataset](#dataset) · [Evaluation](#evaluation) · [Ablations](#ablation-studies) · [Fine-tuning](#fine-tuning) · [Citation](#citation)
+[Overview](#overview) · [Dataset](#dataset) · [Dataset Statistics](#dataset-statistics) · [Evaluation](#evaluation) · [Ablations](#ablation-studies) · [Fine-tuning](#fine-tuning) · [Citation](#citation)
 
 </div>
 
